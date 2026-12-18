@@ -5,12 +5,12 @@ authors:
 - Ellen Graham
 - Marco Carone
 - Andrea Rotnitzky
-date: '2024-09-16'
+date: '2026-06-01'
 publishDate: '2024-12-28T00:23:41.499443Z'
 publication_types:
-- manuscript
-publication: '*arXiv*'
-doi: 10.48550/arXiv.2409.09973
+- article-journal
+publication: '*The Annals of Statistics*, 54(3), 1398–1424'
+doi: 10.1214/25-AOS2609
 abstract: We address the goal of conducting inference about a smooth finite-dimensional
   parameter by utilizing individual-level data from various independent sources. Recent
   advancements have led to the development of a comprehensive theory capable of handling
@@ -36,6 +36,6 @@ tags:
 - Statistics - Methodology
 - Statistics - Statistics Theory
 links:
-- name: URL
-  url: http://arxiv.org/abs/2409.09973
+- name: arXiv
+  url: https://arxiv.org/abs/2409.09973
 ---

@@ -20,18 +20,18 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: PhD Student
+role: Postdoctoral Researcher
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: University of Washington Department of Biostatistics
+  - name: Center for Causal Inference, University of Pennsylvania
     #url: https://openai.com/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:graham18@uw.edu'
+    url: 'mailto:ellen.graham.403@gmail.com'
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/grahamammal
@@ -47,12 +47,9 @@ education:
   - area: PhD Biostatistics
     institution: University of Washington
     date_start: 2021-09-15
-    date_end: 2026-06-15
+    date_end: 2026-08-15
     # summary: |
     #   Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
-    button:
-      text: 'Read Thesis'
-      url: 'https://example.com'
   - area: BA, Applied Mathematics and Statistics
     institution: Macalester College
     date_start: 2017-09-01
@@ -159,4 +156,4 @@ awards:
 
 ## About Me
 
-Ellen Graham is a PhD student at the University of Washington in the Department of Biostatistics where she is advised by Dr. Andrea Rotnitkzy. Her research interests include causal inference, data fusion, and nonparametric and semiparametric statistics.
+Ellen Graham is a postdoctoral researcher at the Center for Causal Inference at the University of Pennsylvania, where she is mentored by Dr. Eric Tchetgen Tchetgen and Dr. Ashkan Ertefaie. She received her PhD in Biostatistics from the University of Washington in 2026, advised by Dr. Andrea Rotnitzky. Her research interests include causal inference, data fusion, and nonparametric and semiparametric statistics, with applications in public health and medicine.
