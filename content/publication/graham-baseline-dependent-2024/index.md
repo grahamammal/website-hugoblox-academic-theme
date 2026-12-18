@@ -19,7 +19,4 @@ abstract: 'Background: It has been commonly reported that therapeutic treatments
   Conclusion: Exaggerated ceiling effects are possible. Further studies could provide meaningful confirmation of ceiling effects in CF, perhaps reducing day-to-day variation by incorporating multiple pre- and post-treatment measurements.
 
   Keywords: Clinical trial; Cystic fibrosis; Measurement error; Single-arm.'
-links:
-- name: URL
-  url: https://www.sciencedirect.com/science/article/pii/S245186542400125X
 ---
